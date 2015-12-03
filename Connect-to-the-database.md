@@ -1,1 +1,1 @@
-Connection to the database happens through the function wbConnect, which requires no inputs, but will ask for a username and password for postgres to create a link.
+Connection to the database happens through the function wbConnect(), which requires no inputs, but will ask for a username and password for postgres to create a link.
