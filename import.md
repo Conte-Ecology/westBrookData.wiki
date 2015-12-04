@@ -9,13 +9,24 @@ creates tags_dead from tags_dead_RAW by trimming columns
 ##form_table_antenna.R
 creates tags_antenna from tags_antenna_RAW by trimming columns
 
-##form_table_recaptures.R
+##form_table_captures.R
 creates tags_captures from tags_captures_RAW by trimming columns
 		
 ##form_table_samples.R
+creates data_sampling from tags_captures by gathering information about unique samples
 
 ##calculate_season_breaks.R
-		"form_table_season_map.R",
+creates data_season from data_sampling by estimating breaks between the four seasons
+
+##form_table_season_map.R
+creates season_map from data_season which provides a season for each day of the year
 		
-		"form_table_tags.R",
-		"form_table_temperature_discharge.R"
+##form_table_tags.R
+creates tags from tags_captures, tags_dead, and tags_antenna by finding unique tags across all detection methods and assigning a new, unique, ordered number to each
+
+##form_table_temperature_discharge.R
+creates data_environmental directly from westbrook_core_environmental_data.csv
+creates data_environmental_average from data_environmental which has seasonal means as well as loess temps and discharge for each day of the year
+creates data_environmental_with_zst_zsd by combining data_environmental with data_environmental_average and calculating differences between observed values and seasonal means or expected (loess) values
+
+
