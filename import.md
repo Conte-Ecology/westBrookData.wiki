@@ -1,16 +1,16 @@
 #This section imports the data files from .csv files in dataIn/originalData to the database
 
 ##import_to_sql.R
-Reads .csv files in and creates (first time) or updates *_RAW tables in postgres
+Reads .csv files in and creates (first time) or updates raw_* tables in postgres
 
 ##form_table_dead.R
-creates tags_dead from tags_dead_RAW by trimming columns
+creates tags_dead from raw_tags_dead by trimming columns
 
 ##form_table_antenna.R
-creates tags_antenna from tags_antenna_RAW by trimming columns
+creates tags_antenna from raw_tags_antenna by trimming columns
 
 ##form_table_captures.R
-creates tags_captures from tags_captures_RAW by trimming columns
+creates tags_captures from raw_tags_captures by trimming columns
 		
 ##form_table_samples.R
 creates data_sampling from tags_captures by gathering information about unique samples
