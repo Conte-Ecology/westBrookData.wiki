@@ -1,10 +1,14 @@
 
 
-This project creates or updates a postgres database for the West Brook data. The major steps are:
+This project contains two major components: makeDatabase and getWBData
+#makeDatabase creates or updates a postgres database for the West Brook data. The major steps are:
 
-# Run the script "updateDatabase.R" 
-## [1. Connect to the database] (https://github.com/Conte-Ecology/westBrookData/wiki/Connect-to-the-database)
-## [2. Import the data files to the database] (https://github.com/Conte-Ecology/westBrookData/wiki/import)
-## 3. Create tables that combine data files into a usable form
-## 4. Assert and clean
+## Run the script "updateDatabase.R" 
+  -Full script path on Osensei: /data/projects/westbrook/code/westBrookData/makeDatabase/updateDatabase.R
 
+### [1. Connect to the database] (https://github.com/Conte-Ecology/westBrookData/wiki/Connect-to-the-database)
+### [2. Import the data files to the database] (https://github.com/Conte-Ecology/westBrookData/wiki/import)
+### 3. Create tables that combine data files into a usable form
+### 4. Assert and clean
+
+#getWBData is a package that provides functions for downloading and processing West Brook data
