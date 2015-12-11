@@ -27,8 +27,4 @@ creates tags from tags_captures, tags_dead, and tags_antenna by finding unique t
 ##form_table_temperature_discharge.R
 creates data_environmental directly from westbrook_core_environmental_data.csv
 
-creates data_environmental_average from data_environmental which has seasonal means as well as loess temps and discharge for each day of the year
-
-creates data_environmental_with_zst_zsd by combining data_environmental with data_environmental_average and calculating differences between observed values and seasonal means or expected (loess) values
-
 
