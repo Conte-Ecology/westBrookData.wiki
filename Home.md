@@ -1,6 +1,6 @@
 
 
-This project contains two major components: makeDatabase and getWBData
+This repo contains two RProjects: makeDatabase and getWBData
 #makeDatabase creates or updates a postgres database for the West Brook data. The major steps are:
 
 ## Run the script "updateDatabase.R" 
