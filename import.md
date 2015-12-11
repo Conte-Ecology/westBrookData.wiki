@@ -22,7 +22,7 @@ creates data_season from data_sampling by estimating breaks between the four sea
 creates season_map from data_season which provides a season for each day of the year
 		
 ##form_table_tags.R
-creates tags from tags_captures, tags_dead, and tags_antenna by finding unique tags across all detection methods and assigning a new, unique, ordered number to each
+creates tags from tags_captures, tags_dead, and tags_antenna by finding unique tags across all detection methods and assigning a new, unique, ordered number to each called tag_number (tag is original PIT id). Tags is a reference table to go between the two labels.
 
 ##form_table_temperature_discharge.R
 creates data_environmental directly from westbrook_core_environmental_data.csv
