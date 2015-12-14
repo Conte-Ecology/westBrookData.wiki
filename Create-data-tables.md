@@ -1,9 +1,10 @@
 These scripts process imported data into more usable formats by subsetting, combining, and/or reformatting. Each script contains column_code which defines the transformations, many are pass-throughs.
 
-form_data_antenna.R
+###form_data_antenna.R
+
 Makes data_antenna from tags_antenna
 
-form_data_boundary_detections.R
+###form_data_boundary_detections.R
 Makes data_boundary_detections from data_antenna, by subsetting for antennas that represent study area boundaries
 
 form_data_captures.R
