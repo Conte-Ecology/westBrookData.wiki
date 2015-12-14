@@ -1,5 +1,6 @@
 ###Variables retained in both data_stationary_antenna and data_portable_antenna
-survey                             
+survey
+detection_date (was earliest_detection_date_time in raw)                             
 "tag"
 sample_type"                        
  [7] "reader_id"
