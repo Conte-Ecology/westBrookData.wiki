@@ -1,4 +1,4 @@
-These scripts process columns to make them usable (e.g., convert text dates to POSIX.ct). Each script contains column_code which defines the transformations, many are pass-throughs.  
+These scripts process imported data into more usable formats by subsetting, combining, and/or reformatting. Each script contains column_code which defines the transformations, many are pass-throughs.
 
 form_data_antenna.R
 Makes data_antenna from tags_antenna
