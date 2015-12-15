@@ -21,5 +21,7 @@ Makes data_smolts from data_trap_captures by subsetting to salmon
 ###form_data_tag_history.R
 Makes data_tag_history from data_seasonal_captures, data_trap_captures, and data_boundary_detections to provide detection histories for each tag
 
+Cohorts are assigned to each fish during this step.
+
 ###form_data_locations.R
 Makes data_locations by reading in "section_table.rds"
