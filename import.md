@@ -12,8 +12,8 @@ creates tags_antenna from raw_tags_antenna by trimming columns
 ##form_table_captures.R
 creates tags_captures from raw_tags_captures by trimming columns
 		
-##form_table_samples.R
-creates data_sampling from tags_captures by gathering information about unique samples
+##form_table_seasonal_samples.R
+creates data_seasonal_sampling from tags_captures by gathering information about unique samples
 
 ##calculate_season_breaks.R
 creates data_season from data_sampling by estimating breaks between the four seasons
