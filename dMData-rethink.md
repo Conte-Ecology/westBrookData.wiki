@@ -1,13 +1,15 @@
 ## Major tasks
-  - Connect to data table
-  - Subset core dataTable
-  - List variables to keep
-  - Prepare for CMR - long format
-  - subset for availability - 'creates cmrData'
-  - add proportion of sections sampled
+CONNECT
+  - Connect to data table GENERAL
 
-  - add env data
-  - add median date env data for uncaptured occasions for each fish
+GET
+  - Row and column selection GENERAL
+  - Prepare for CMR - long format GENERAL
+  - subset for availability - 'creates cmrData' ARGUMENT OF PREPARE CMR
+  - add proportion of sections sampled WILL BE PART OF CORE
+
+  - add env data DAILY MEANS WILL BE STORED IN DB, ADDING SHOULD BE GENERAL
+  - add median date env data for uncaptured occasions for each fish ARGUMENT OF ENV DATA
   - add antenna efficiency
   - add lagged env data (add interval)
 
