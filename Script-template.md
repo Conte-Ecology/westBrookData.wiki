@@ -1,19 +1,19 @@
-createCoreData()
+###createCoreData()
 
 downloads all rows from sample types of interest
 
-addTagProperties()
+###addTagProperties()
 
 adds in immutable tag properties (e.g., cohort, species)
 
-selectRows()
+###selectRows()
 
 subsets to rows of interest (e.g., by species, river)
 
-createCMR()
+###createCMR()
 
-addEnvironmental(lagged, median or mean or whatever)
+###addEnvironmental(lagged, median or mean or whatever)
 
-addAntennaEfficiency()
+###addAntennaEfficiency()
 
-addBetweenOccasionObs(antenna hits)
+###addBetweenOccasionObs(antenna hits)
