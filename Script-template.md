@@ -1,6 +1,6 @@
 ###createCoreData()
 
-downloads all rows from sample types of interest
+downloads all rows from sample types of interest with specified columns
 
 ###addTagProperties()
 
