@@ -1,7 +1,14 @@
 createCoreData()
 
+downloads all rows from sample types of interest
+
+addTagProperties()
+
+adds in immutable tag properties (e.g., cohort, species)
+
 selectRows()
- -
+
+subsets to rows of interest (e.g., by species, river)
 
 createCMR()
 
